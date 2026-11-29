@@ -12,25 +12,25 @@
   "targetSdk": 33,
   "package": "com.wifensor.wifensor",
   "release": {
-    "tag": "build-21",
-    "publishedAt": "2026-11-29T07:10:47Z",
+    "tag": "build-23",
+    "publishedAt": "2026-11-29T07:41:26Z",
     "notes": "Wifensor.apk fonctionne sur tous les téléphones Android 7 et plus récents, toutes marques.",
     "assets": [
       {
         "name": "icon.png",
-        "url": "https://github.com/Rody-241/wifensor/releases/download/build-21/icon.png",
+        "url": "https://github.com/Rody-241/wifensor/releases/download/build-23/icon.png",
         "size": 31319
       },
       {
         "name": "Wifensor.apk",
-        "url": "https://github.com/Rody-241/wifensor/releases/download/build-21/Wifensor.apk",
-        "size": 51345096
+        "url": "https://github.com/Rody-241/wifensor/releases/download/build-23/Wifensor.apk",
+        "size": 51361480
       }
     ]
   },
   "cert": "208590f24a53c9dcc3b99674f90fb61a50a644c057dbcc4e2fe4a90892e02d43",
   "scan": {
-    "sha256": "13308e5fdc4fc8309bc18bab5943d1479f184b2f170d0f5bc4e31e4607077057",
+    "sha256": "8646433c02b69c6bc4c2b6f888a9f75827690cceaf114712d7991bc7c97f268c",
     "status": "pending"
   }
 }
