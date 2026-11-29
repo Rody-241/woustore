@@ -12,29 +12,25 @@
   "targetSdk": 33,
   "package": "com.wifensor.wifensor",
   "release": {
-    "tag": "build-19",
-    "publishedAt": "2026-11-28T14:48:34Z",
+    "tag": "build-21",
+    "publishedAt": "2026-11-29T07:10:47Z",
     "notes": "Wifensor.apk fonctionne sur tous les téléphones Android 7 et plus récents, toutes marques.",
     "assets": [
       {
         "name": "icon.png",
-        "url": "https://github.com/Rody-241/wifensor/releases/download/build-19/icon.png",
+        "url": "https://github.com/Rody-241/wifensor/releases/download/build-21/icon.png",
         "size": 31319
       },
       {
         "name": "Wifensor.apk",
-        "url": "https://github.com/Rody-241/wifensor/releases/download/build-19/Wifensor.apk",
+        "url": "https://github.com/Rody-241/wifensor/releases/download/build-21/Wifensor.apk",
         "size": 51345096
       }
     ]
   },
   "cert": "208590f24a53c9dcc3b99674f90fb61a50a644c057dbcc4e2fe4a90892e02d43",
   "scan": {
-    "sha256": "a09e6f6057997f7db1b2432e88fd9fca496ee2d6011c76a15d36751f426a753d",
-    "status": "done",
-    "malicious": 0,
-    "suspicious": 0,
-    "engines": 72,
-    "link": "https://www.virustotal.com/gui/file/a09e6f6057997f7db1b2432e88fd9fca496ee2d6011c76a15d36751f426a753d"
+    "sha256": "13308e5fdc4fc8309bc18bab5943d1479f184b2f170d0f5bc4e31e4607077057",
+    "status": "pending"
   }
 }
