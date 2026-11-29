@@ -31,6 +31,10 @@
   "cert": "208590f24a53c9dcc3b99674f90fb61a50a644c057dbcc4e2fe4a90892e02d43",
   "scan": {
     "sha256": "8646433c02b69c6bc4c2b6f888a9f75827690cceaf114712d7991bc7c97f268c",
-    "status": "pending"
+    "status": "done",
+    "malicious": 0,
+    "suspicious": 0,
+    "engines": 72,
+    "link": "https://www.virustotal.com/gui/file/8646433c02b69c6bc4c2b6f888a9f75827690cceaf114712d7991bc7c97f268c"
   }
 }
